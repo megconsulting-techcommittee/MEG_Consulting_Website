@@ -20,6 +20,8 @@ import ge_aerospace from "../../Images/Projects/Clients/ge_aerospace.png";
 import amway from "../../Images/Projects/Clients/amway.png";
 import cityofa2 from "../../Images/Projects/Clients/cityofa2.png";
 import mdcr from "../../Images/Projects/Clients/mdcr.png";
+import dte from "../../Images/Projects/Clients/dte.png";
+import doughobs from "../../Images/Projects/Clients/doughobs.png";
 
 const SectionContainer = styled.div`
   width: 100vw;
@@ -59,7 +61,8 @@ const TitleText = styled.h1`
 `;
 
 const ClientsContainer = styled.div`
-  width: 60%;
+  margin-top: -20px;
+  width: 54%;
   max-width: 1200px;
   background-color: #ffffff;
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
@@ -83,33 +86,33 @@ const BottomText = styled.p`
 
 const ClientLogo = styled.img`
   width: 100%;
-  max-height: 10vh;
+  max-height: 9vh;
   object-fit: contain;
 `;
 
 function PastClientsSection() {
   const clients = [
     mcdonalds,
-    dominos,
-    ford,
-    gm,
     boeing,
+    dominos,
+    gm,
+    ford,
     atandt,
     wholefoods,
     bluecrossblueshield,
     nba,
-    siemens,
-    ge_aerospace,
-    lazboy,
+    zingermans,
+    cityofa2,
+    doughobs,
     amway,
     michigan,
-    cityofa2,
-    mosburger,
-    zingermans,
-    washtenawdairy,
     mdcr,
-    dematic,
-  ];
+    mosburger,
+    siemens,
+    washtenawdairy,
+    ge_aerospace,
+    dte,
+  ]
 
   return (
     <SectionContainer>
